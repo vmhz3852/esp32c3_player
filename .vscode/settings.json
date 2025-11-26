@@ -1,0 +1,25 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.espIdfPathWin": "c:\\PCL2\\esp32\\v5.5.1\\esp-idf",
+  "idf.pythonInstallPath": "c:\\PCL2\\esp32\\tools\\tools\\idf-python\\3.11.2\\python.exe",
+  "idf.espAdfPathWin": "C:\\PCL2\\esp32\\esp-adf",
+  "idf.openOcdConfigs": [
+    "board/esp32c3-builtin.cfg"
+  ],
+  "idf.portWin": "COM6",
+  "idf.toolsPathWin": "c:\\PCL2\\esp32\\tools",
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32c3"
+  },
+  "clangd.path": "c:\\PCL2\\esp32\\tools\\tools\\esp-clang\\esp-19.1.2_20250312\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=c:\\PCL2\\esp32\\tools\\tools\\xtensa-esp-elf\\esp-14.2.0_20241119\\xtensa-esp-elf\\bin\\xtensa-esp32-elf-gcc.exe",
+    "--compile-commands-dir=${workspaceFolder}\\build"
+  ],
+  "files.associations": {
+    "*.json": "c",
+    "sdkconfig.h": "c"
+  },
+  "idf.flashType": "UART"
+}

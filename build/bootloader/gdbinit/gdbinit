@@ -1,0 +1,2 @@
+source C:/PCL2/esp32/myproject/espc3_player/build/bootloader/gdbinit/symbols
+source C:/PCL2/esp32/myproject/espc3_player/build/bootloader/gdbinit/connect
